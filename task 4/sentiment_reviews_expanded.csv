@@ -1,0 +1,86 @@
+review_id,review_text,sentiment
+1,"The product quality is exceptional, exceeded all my expectations!",positive
+2,Terrible customer service and the item arrived completely damaged.,negative
+3,"Average performance, decent for the price point but nothing special.",neutral
+4,"Absolutely love this! Easy to setup, robust, and works flawlessly.",positive
+5,Stopped working after two days. Extremely disappointed with the purchase.,negative
+6,Customer support helped resolve my setup question within ten minutes.,positive
+7,Delivery was slow and package was missing one adapter cable.,negative
+8,Clean interface and intuitive controls. Highly recommended for students.,positive
+9,"Not worth the money, plenty of better alternatives available.",negative
+10,Great value and durable build. Would definitely purchase again.,positive
+11,The product is excellent and I am very happy,positive
+12,"Really good quality, I am satisfied",positive
+13,"Amazing item, works perfectly",positive
+14,"I love it, great purchase",positive
+15,Very happy with the performance,positive
+16,Fantastic build and easy to use,positive
+17,The sound is good and the battery is great,positive
+18,Excellent service and fast delivery,positive
+19,"I am pleased, highly recommend it",positive
+20,Superb value for money,positive
+21,Works well and looks nice,positive
+22,Best purchase I have made,positive
+23,"Good product, happy customer",positive
+24,"Awesome features, very satisfied",positive
+25,Delivery was quick and packaging was perfect,positive
+26,Support team was helpful and friendly,positive
+27,Nice design and reliable performance,positive
+28,"Wonderful experience, will buy again",positive
+29,The quality is impressive,positive
+30,Setup was simple and it runs smoothly,positive
+31,The product is very bad and I am not satisfied,negative
+32,"Poor quality, I am unhappy",negative
+33,"Terrible item, does not work",negative
+34,"I hate it, waste of money",negative
+35,Very disappointed with the performance,negative
+36,Cheap build and hard to use,negative
+37,The sound is bad and the battery is awful,negative
+38,Horrible service and late delivery,negative
+39,"Not good, I do not recommend it",negative
+40,Worst purchase I have made,negative
+41,It is not working properly,negative
+42,"Bad product, angry customer",negative
+43,"Useless features, not happy",negative
+44,It broke within a week,negative
+45,Delivery was delayed and the box was damaged,negative
+46,Support team was rude and unhelpful,negative
+47,Ugly design and unreliable performance,negative
+48,"Awful experience, will not buy again",negative
+49,The quality is not good at all,negative
+50,Setup was confusing and it keeps crashing,negative
+51,"The product is okay, nothing special",neutral
+52,"Average quality, neither good nor bad",neutral
+53,It is fine for the price,neutral
+54,It works as described,neutral
+55,Decent item but nothing great,neutral
+56,The performance is average,neutral
+57,It is an ordinary product,neutral
+58,Delivery arrived on the expected date,neutral
+59,The build is acceptable,neutral
+60,"Not great, not terrible",neutral
+61,"It does the job, that is all",neutral
+62,"Moderate battery life, as expected",neutral
+63,The design is plain and standard,neutral
+64,Service was okay,neutral
+65,I have no strong opinion about it,neutral
+66,"Fair value, similar to other brands",neutral
+67,It is usable but basic,neutral
+68,"Mediocre sound, fine for casual use",neutral
+69,The item is just alright,neutral
+70,Quality is normal for this range,neutral
+71,The phone comes with a charger and USB cable,neutral
+72,The box includes a manual and warranty card,neutral
+73,This laptop has two USB ports,neutral
+74,The package contains one adapter and a cable,neutral
+75,The watch is available in black and blue,neutral
+76,I ordered the product on Monday,neutral
+77,The device runs on two batteries,neutral
+78,The speaker connects through Bluetooth,neutral
+79,The bag has three compartments,neutral
+80,The screen size is six inches,neutral
+81,The kit includes earphones and a charging cord,neutral
+82,It was delivered in a cardboard box,neutral
+83,The router has four antennas,neutral
+84,The model was launched last year,neutral
+85,The bottle holds one litre of water,neutral
